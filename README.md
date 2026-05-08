@@ -1,16 +1,95 @@
-# safenet_ai_app
+# 📱 SafeNet AI — Smart Home Residence Android App
 
-A new Flutter project.
+SafeNet AI Android is a Flutter-based mobile application connected to the SafeNet AI Django backend. It provides residents with emergency alerts, community chat, and real-time AI monitoring features.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📸 Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+| | |
+|---|---|
+| **🚀 Server Configuration** | **🔐 Login Page** |
+| <img src="screenshots/ip_page.jpeg" width="300"/> | <img src="screenshots/login_page.jpeg" width="300"/> |
+| **🏠 Home & Panic Button** | **👤 Profile Page** |
+| <img src="screenshots/home_page.jpeg" width="300"/> | <img src="screenshots/profile_page.jpeg" width="300"/> |
+| **💬 Chat** | |
+| <img src="screenshots/chat.jpeg" width="300"/> | |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Features
+
+- 🚀 Server IP Configuration
+- 👤 Resident & Worker Login
+- 🚨 Panic Button — trigger emergency alert instantly
+- 📳 Volume Button & Shake to Alert
+- 💬 Chat with Authority (AI Moderated)
+- 👤 View & Edit Profile
+- 👨‍👩‍👧 Manage Family Members
+- 📋 Submit Complaints
+- 👷 Request Worker Services
+- 🐕 Report Stray Dog Alerts
+- 🔔 Notifications
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Flutter |
+| Language | Dart |
+| Backend | Django REST API |
+| Platform | Android |
+
+---
+
+## ⚙️ How to Run Locally
+
+### Prerequisites
+- Flutter SDK
+- Android Studio
+- Django backend running locally
+
+### Steps
+
+**1. Clone the repository**
+```bash
+git clone https://github.com/justin-0/safenet-android.git
+cd safenet-android
+```
+
+**2. Install dependencies**
+```bash
+flutter pub get
+```
+
+**3. Run the app**
+```bash
+flutter run
+```
+
+**4. Enter server IP**
+
+When app opens → enter your local IP address to connect to Django backend
+
+---
+
+## 🌐 Backend Repository
+
+The Django web backend repository is available here:
+👉 [safenet-web](https://github.com/justin-0/safenet-web)
+
+---
+
+## 👨‍💻 Developer
+
+**Justin**
+- 🎓 BCA Graduate
+- 💼 1 Year Experience as Junior Software Developer
+
+---
+
+## 📄 License
+
+This project is for educational purposes.
